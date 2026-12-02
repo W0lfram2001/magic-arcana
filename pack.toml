@@ -1,0 +1,13 @@
+name = "Magic craft"
+author = "Cob4lt"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "0dbfe434855965f967a0aefbc67a7b81375771b1fd350c2414bf1858da4b8e14"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"
